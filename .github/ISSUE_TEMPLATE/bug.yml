@@ -1,0 +1,42 @@
+name: Report a bug / 不具合の報告
+description: VORN α1 — Report a bug / 不具合の報告
+body:
+  - type: markdown
+    attributes:
+      value: Posts are public. Remove keys, personal information and unreleased work. / 投稿は公開されます。API キー、個人情報、未公開の作品は含めないでください。
+  - type: input
+    id: version
+    attributes:
+      label: Version / VORN のバージョン
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and version / OS とバージョン
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Steps to reproduce / 再現手順
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Expected behavior / 期待した動作
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior / 実際の動作
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional, review before attaching) / ログ（任意・内容を確認してから添付）
+    validations:
+      required: false
