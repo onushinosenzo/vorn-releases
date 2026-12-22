@@ -1,0 +1,30 @@
+name: Share feedback / ご意見・ご要望
+description: VORN α1 — Share feedback / ご意見・ご要望
+body:
+  - type: markdown
+    attributes:
+      value: Posts are public. Remove keys, personal information and unreleased work. / 投稿は公開されます。API キー、個人情報、未公開の作品は含めないでください。
+  - type: input
+    id: version
+    attributes:
+      label: Version / VORN のバージョン
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and version / OS とバージョン
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What are you working on? / どんな作業で使いますか？
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you change? / ご意見・改善してほしい点
+    validations:
+      required: true
